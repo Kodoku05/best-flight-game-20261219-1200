@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERWING — Coast Courier</title>
+<style>
+  html,body{margin:0;padding:0;height:100%;background:#0b1626;overflow:hidden;
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+  #wrap{position:fixed;inset:0}
+  canvas{display:block;width:100%;height:100%}
+  .btn{position:absolute;top:14px;z-index:5;border:1px solid rgba(255,214,150,.55);
+    background:rgba(10,22,38,.72);color:#ffe9c4;border-radius:10px;padding:8px 14px;
+    font-size:15px;font-weight:600;cursor:pointer;letter-spacing:.04em}
+  .btn:hover{background:rgba(38,64,96,.85)}
+  #soundBtn{right:14px}
+  #pauseBtn{right:178px}
+  #menuBtn{right:302px}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <button class="btn" id="menuBtn" type="button">☰ MISSIONS</button>
+  <button class="btn" id="pauseBtn" type="button">❚❚ PAUSE</button>
+  <button class="btn" id="soundBtn" type="button">♪ SOUND ON</button>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
